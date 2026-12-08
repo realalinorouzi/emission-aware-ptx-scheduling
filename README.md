@@ -1,6 +1,8 @@
 # Emission-aware Power-to-X scheduling and sold product carbon intensity
 
 **Research code accompanying:** Ali Norouzi and Erdal Aydin, *Hourly Carbon Intensity of Sold Hydrogen, Ammonia, and Methanol under Emission-Aware Scheduling*.
+https://doi.org/10.1016/j.seta.2026.105594
+https://research.aalto.fi/en/publications/hourly-carbon-intensity-of-sold-hydrogen-ammonia-and-methanol-und/
 
 This repository provides the computational workflow used to examine how day-ahead electricity-emission signals affect the operation of a grid-connected Power-to-X (PtX) plant and the carbon intensity (CI) of hydrogen (H₂), ammonia (NH₃), and methanol (MeOH) **actually withdrawn for sale**. The analysis links electricity-generation forecasts and emission signals to rolling-horizon scheduling, followed by ex-post carbon accounting through synthesis, labeled inventories, ammonia cracking, and product withdrawal.
 
